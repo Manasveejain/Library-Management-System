@@ -3,8 +3,8 @@ import java.util.Scanner;
 public class Library {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
-        System.out.println("********************Welcome to the GFG Library!********************");
-        System.out.println("Select From The Following Options");
+        System.out.println("********************Welcome to the Library!********************");
+        System.out.println("\tSelect From The Following Options");
         System.out.println(
             "**********************************************************************");
         books ob = new books();
